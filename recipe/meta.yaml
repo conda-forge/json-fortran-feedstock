@@ -1,5 +1,5 @@
 {% set name = "json-fortran" %}
-{% set version = "9.3.1" %}
+{% set version = "10.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jacobwilliams/{{ name }}/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 301a8d205bc7510b21c731130c30babd552c33e3f20568ce732b5e165b1f7a86
+  sha256: da1230f175acc1bc582325f39017326232802da3f135adf5da98fda5e239f56b
 
 build:
   number: 0
